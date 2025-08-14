@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cidade RP — Servidor Roleplay Brasileiro</title>
+  <meta name="description" content="Servidor de Roleplay brasileiro com whitelist, economia dinâmica e eventos semanais. Entra no Discord e vem viver sua história!" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <meta property="og:title" content="Cidade RP — Servidor Roleplay Brasileiro" />
+  <meta property="og:description" content="Whitelist aberta, economia dinâmica e eventos semanais. Vem jogar!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og-image.png" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="styles.css" as="style" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#">
+        <img src="assets/logo.svg" alt="Logo Cidade RP" width="36" height="36" />
+        <span>Cidade RP</span>
+      </a>
+
+      <button id="btn-menu" class="btn-menu" aria-expanded="false" aria-controls="menu">
+        <span class="sr-only">Abrir menu</span>
+        ☰
+      </button>
+
+      <nav id="menu" class="menu" aria-label="Principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#como-entrar">Como entrar</a>
+        <a href="#regras">Regras</a>
+        <a href="#staff">Staff</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contato">Contato</a>
+        <a class="btn btn-primary" href="https://discord.gg/seu-link" target="_blank" rel="noopener">Entrar no Discord</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Viva sua história na <span class="grad">Cidade RP</span></h1>
+        <p class="lead">Servidor brasileiro de Roleplay com imersão, economia viva e eventos semanais. Whitelist aberta!</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#como-entrar">Começar agora</a>
+          <a class="btn btn-ghost" href="#regras">Ver regras</a>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Jogadores online</h3>
+            <p class="stat"><span id="stat-online" aria-live="polite">—</span></p>
+            <p class="muted">Atualiza a cada 60s (simulação local).</p>
+          </article>
+          <article class="card">
+            <h3>Ping médio</h3>
+            <p class="stat"><span id="stat-ping">—</span> ms</p>
+            <p class="muted">Estimado localmente.</p>
+          </article>
+          <article class="card">
+            <h3>Whitelist</h3>
+            <p class="stat"><span id="stat-whitelist">Aberta</span></p>
+            <p class="muted">Responda o formulário e aguarde.</p>
+          </article>
+        </div>
+      </div>
+      <div class="hero-bg" aria-hidden="true"></div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2>Sobre o servidor</h2>
+          <p>Focamos em <strong>qualidade de RP</strong>, com regras claras, suporte ativo e administração presente. Economia dinâmica,
+          facções equilibradas e oportunidades para civis, policiais, médicos e mecânicos.</p>
+          <ul class="checklist">
+            <li>Eventos semanais organizados pela staff</li>
+            <li>Whitelist com entrevistas rápidas</li>
+            <li>Script base leve e otimizado</li>
+            <li>Banimentos por <abbr title="Realidade do Personagem">RP</abbr> fraco ou anti-RP</li>
+          </ul>
+          <div class="cta-inline">
+            <a class="btn btn-primary" href="https://discord.gg/seu-link" target="_blank" rel="noopener">Entrar no Discord</a>
+            <a class="btn btn-ghost" href="#faq">Tirar dúvidas</a>
+          </div>
+        </div>
+        <div class="card media">
+          <img src="assets/cidade-hero.webp" alt="Vista aérea da cidade ao entardecer" width="640" height="360"/>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMO ENTRAR -->
+    <section id="como-entrar" class="section alt">
+      <div class="container">
+        <h2>Como entrar</h2>
+        <ol class="steps">
+          <li><strong>Entre no Discord</strong> para ler anúncios e regras.</li>
+          <li><strong>Preencha a whitelist</strong> com atenção aos cenários.</li>
+          <li><strong>Aguarde contato</strong> para entrevista e liberação.</li>
+          <li><strong>Conecte no servidor</strong> e comece sua história!</li>
+        </ol>
+
+        <div class="grid-2">
+          <a class="card link-card" href="https://forms.gle/seu-form" target="_blank" rel="noopener">
+            <h3>Formulário de whitelist</h3>
+            <p>Responda perguntas sobre regras, personagem e noções de RP.</p>
+            <span class="chip">Google Forms</span>
+          </a>
+          <a class="card link-card" href="fivem://connect/127.0.0.1:30120">
+            <h3>Conectar no FiveM</h3>
+            <p>Clique aqui quando for aprovado para entrar direto.</p>
+            <span class="chip">FiveM</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- REGRAS -->
+    <section id="regras" class="section">
+      <div class="container">
+        <h2>Regras principais</h2>
+        <div class="rules-grid">
+          <article class="rule">
+            <h3>1) Sem anti-RP</h3>
+            <p>Comportamentos fora do personagem, troll ou bug abuse resultam em punição.</p>
+          </article>
+          <article class="rule">
+            <h3>2) Valor à vida</h3>
+            <p>Seu personagem deve prezar pela própria segurança em todas as situações.</p>
+          </article>
+          <article class="rule">
+            <h3>3) RDM/VDM</h3>
+            <p>Proibido matar/atropelar sem contexto de RP claro e prévio.</p>
+          </article>
+          <article class="rule">
+            <h3>4) Meta/Powergaming</h3>
+            <p>Não use info externa no RP e não force ações impossíveis.</p>
+          </article>
+        </div>
+        <p class="muted center">Regras completas no Discord.</p>
+      </div>
+    </section>
+
+    <!-- STAFF -->
+    <section id="staff" class="section alt">
+      <div class="container">
+        <h2>Staff</h2>
+        <div class="grid-3">
+          <div class="card person">
+            <img class="avatar" src="assets/p1.webp" alt="Admin: Alex" width="120" height="120"/>
+            <h3>Alex</h3>
+            <p class="muted">Admin Geral</p>
+          </div>
+          <div class="card person">
+            <img class="avatar" src="assets/p2.webp" alt="Moderador: Bia" width="120" height="120"/>
+            <h3>Bia</h3>
+            <p class="muted">Moderadora</p>
+          </div>
+          <div class="card person">
+            <img class="avatar" src="assets/p3.webp" alt="Suporte: Caio" width="120" height="120"/>
+            <h3>Caio</h3>
+            <p class="muted">Suporte</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- VENDAS VIP -->
+    <section id="vip" class="section">
+      <div class="container">
+        <h2>VIP da Cidade</h2>
+        <p class="lead">Apoie o servidor e desbloqueie benefícios exclusivos com nosso sistema de VIP.</p>
+        <div class="grid-3">
+          <div class="card">
+            <h3>VIP Bronze</h3>
+            <p class="muted">30 dias</p>
+            <ul class="checklist">
+              <li>Salário extra</li>
+              <li>Casa exclusiva</li>
+              <li>Tag no Discord</li>
+            </ul>
+            <p class="stat">R$ 25,00</p>
+            <a href="https://mpago.la/1imqd3Y" target="_blank" rel="noopener" class="btn btn-primary btn-buy-vip" data-pacote="VIP Bronze" data-preco="R$ 25,00">Comprar</a>
+          </div>
+          <div class="card">
+            <h3>VIP Prata</h3>
+            <p class="muted">30 dias</p>
+            <ul class="checklist">
+              <li>Todos benefícios do Bronze</li>
+              <li>Veículo exclusivo</li>
+              <li>Prioridade na fila</li>
+            </ul>
+            <p class="stat">R$ 40,00</p>
+            <a href="https://link.mercadopago.com.br/capitaldopecado" target="_blank" rel="noopener" class="btn btn-primary btn-buy-vip" data-pacote="VIP Prata" data-preco="R$ 40,00">Comprar</a>
+          </div>
+          <div class="card">
+            <h3>VIP Ouro</h3>
+            <p class="muted">30 dias</p>
+            <ul class="checklist">
+              <li>Todos benefícios do Prata</li>
+              <li>2 veículos exclusivos</li>
+              <li>Garagem VIP</li>
+            </ul>
+            <p class="stat">R$ 60,00</p>
+            <a href="https://link.mercadopago.com.br/capitaldopecado" target="_blank" rel="noopener" class="btn btn-primary btn-buy-vip" data-pacote="VIP Ouro" data-preco="R$ 60,00">Comprar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARROS VIP -->
+    <section id="carros-vip" class="section alt">
+      <div class="container">
+        <h2>Carros VIP</h2>
+        <p class="lead">Modelos exclusivos para membros VIP. Substitua as imagens e nomes pelos do seu servidor.</p>
+        <div class="grid-3">
+          <div class="card media">
+            <img src="assets/car-vip1.webp" alt="Carro VIP 1" width="320" height="180">
+            <h3>Dodge Charger VIP</h3>
+            <p class="muted">Velocidade e estilo incomparáveis.</p>
+            <p class="stat">R$ 120,00</p>
+            <a href="https://link.mercadopago.com.br/capitaldopecado" target="_blank" rel="noopener" class="btn btn-primary btn-buy-car" data-carro="Dodge Charger VIP" data-preco="R$ 120,00">Comprar Carro VIP</a>
+          </div>
+          <div class="card media">
+            <img src="assets/car-vip2.webp" alt="Carro VIP 2" width="320" height="180">
+            <h3>Lamborghini Aventador VIP</h3>
+            <p class="muted">Luxo e desempenho para poucos.</p>
+            <p class="stat">R$ 250,00</p>
+            <a href="https://link.mercadopago.com.br/capitaldopecado" target="_blank" rel="noopener" class="btn btn-primary btn-buy-car" data-carro="Lamborghini Aventador VIP" data-preco="R$ 250,00">Comprar Carro VIP</a>
+          </div>
+          <div class="card media">
+            <img src="assets/car-vip3.webp" alt="Carro VIP 3" width="320" height="180">
+            <h3>BMW M4 VIP</h3>
+            <p class="muted">Elegância e potência nas ruas.</p>
+            <p class="stat">R$ 180,00</p>
+            <a href="https://link.mercadopago.com.br/capitaldopecado" target="_blank" rel="noopener" class="btn btn-primary btn-buy-car" data-carro="BMW M4 VIP" data-preco="R$ 180,00">Comprar Carro VIP</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <h2>Perguntas frequentes</h2>
+        <details class="faq">
+          <summary>Preciso de idade mínima?</summary>
+          <p>Recomendado 16+. Menores com boa conduta podem ser analisados.</p>
+        </details>
+        <details class="faq">
+          <summary>Tem whitelist por call?</summary>
+          <p>Sim, pode ocorrer entrevista rápida no Discord.</p>
+        </details>
+        <details class="faq">
+          <summary>Quais são os horários de pico?</summary>
+          <p>Geralmente 19h–23h (BRT).</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section alt">
+      <div class="container">
+        <h2>Contato</h2>
+        <form class="form" id="form-contato" method="post" action="#" novalidate>
+          <label>
+            <span>Seu nome</span>
+            <input name="nome" required maxlength="60" autocomplete="name" />
+          </label>
+          <label>
+            <span>Email</span>
+            <input name="email" type="email" required maxlength="120" autocomplete="email" />
+          </label>
+          <label class="full">
+            <span>Mensagem</span>
+            <textarea name="mensagem" required rows="5" maxlength="1200"></textarea>
+          </label>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Enviar</button>
+            <span id="form-status" role="status" aria-live="polite"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand-row">
+        <img src="assets/logo.svg" alt="" width="24" height="24" />
+        <strong>Cidade RP</strong>
+      </div>
+      <nav class="footer-nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#regras">Regras</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <p class="muted">© <span id="ano"></span> Cidade RP. Não afiliado ao FiveM.</p>
+    </div>
+  </footer>
+</body>
+</html>

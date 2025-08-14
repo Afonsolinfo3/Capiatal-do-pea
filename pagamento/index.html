@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cidade RP - VIP</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Venda de VIP</h1>
+
+<a href="javascript:void(0)" 
+   onclick="openPaymentModal('VIP Ouro', 'R$ 60,00', 'suachave@pix.com', 'assets/pix-qr.png', 'https://pagamento.com/vip-ouro')" 
+   class="btn btn-primary">
+   Comprar VIP Ouro
+</a>
+
+<!-- Modal de Pagamento -->
+<div id="paymentModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2 id="paymentTitle">Pagamento</h2>
+    <p id="paymentDescription"></p>
+    <div id="paymentDetails">
+      <h3>Pix</h3>
+      <p>Chave Pix: <strong id="pixKey">suachave@pix.com</strong></p>
+      <img id="pixQr" src="assets/pix-qr.png" alt="QR Code Pix" width="200">
+      <hr>
+      <h3>Link Alternativo</h3>
+      <a id="paymentLink" href="#" target="_blank" class="btn btn-primary">Pagar Agora</a>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
