@@ -1,0 +1,36 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b0b0f;
+  --fg: #fafafa;
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.container {
+  @apply max-w-6xl mx-auto px-4;
+}
+.card {
+  @apply bg-white/5 rounded-2xl shadow-soft border border-white/10;
+}
+.btn {
+  @apply inline-flex items-center justify-center rounded-xl px-4 py-2 font-semibold transition;
+}
+.btn-primary {
+  @apply btn bg-primary text-primary-foreground hover:opacity-90;
+}
+.btn-outline {
+  @apply btn border border-white/20 hover:bg-white/10;
+}
+.badge {
+  @apply text-xs uppercase tracking-wide rounded-full border px-2 py-1 border-white/20;
+}
+input, select {
+  @apply bg-white/5 border border-white/10 rounded-xl px-3 py-2 outline-none;
+}
